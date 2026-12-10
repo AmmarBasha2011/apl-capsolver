@@ -3,7 +3,7 @@
  "package": "capsolver",
  "version": "1.0.0",
  "title": "مكتبة capsolver للغة APL",
- "description": "مكتبة capsolver للغة APL. كلمات عربية للغة APL تلف حزمة capsolver.",
+ "description": "حل الكابتشا عبر CapSolver بأسماء عربية: إرسال الطلبات واستلام النتائج.",
  "entry": "capsolver_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
